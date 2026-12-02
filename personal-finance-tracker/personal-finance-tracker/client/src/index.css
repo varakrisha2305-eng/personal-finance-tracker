@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-ink-950 text-slate-200 font-sans antialiased; }
+  input, select, textarea { @apply bg-ink-800 border border-ink-600 rounded-lg px-3 py-2.5 text-sm text-slate-100 w-full outline-none focus:border-brand focus:ring-2 focus:ring-brand/30; }
+  label { @apply text-xs font-medium text-slate-400 mb-1 block; }
+  ::-webkit-scrollbar { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-thumb { @apply bg-ink-600 rounded; }
+}
+@layer components {
+  .card { @apply bg-ink-900 border border-ink-700 rounded-2xl p-5; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors; }
+  .btn-primary { @apply btn bg-brand text-white hover:bg-brand-deep; }
+  .btn-ghost { @apply btn bg-ink-800 text-slate-300 hover:bg-ink-700 border border-ink-600; }
+}
