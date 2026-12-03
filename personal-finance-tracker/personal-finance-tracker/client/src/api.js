@@ -1,8 +1,8 @@
 import axios from 'axios';
 
-const api = axios.create({
- baseURL: VITE_API_URL, // e.g. https://tamaro-backend.vercel.app/api
-});
+// client/src/api.js (or wherever you use axios/fetch)
+const API = import.meta.env.VITE_API_URL;
+// example: axios.get(`${API}/api/transactions`)
 
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem('pft_token');
