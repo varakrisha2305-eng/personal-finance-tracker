@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || '/api', // e.g. https://tamaro-backend.vercel.app/api
+ baseURL: VITE_API_URL, // e.g. https://tamaro-backend.vercel.app/api
 });
 
 api.interceptors.request.use((config) => {
